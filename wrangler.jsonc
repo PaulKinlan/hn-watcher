@@ -27,7 +27,7 @@
       "head_sampling_rate": 1
     }
   },
-  // Val Town check-users.ts interval was disabled before enabling Cloudflare's 5-minute cron.
+  // Poll watched HN users, threads, and keywords every 5 minutes
   "triggers": {
     "crons": ["*/5 * * * *"]
   }
